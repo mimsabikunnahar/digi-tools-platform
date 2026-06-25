@@ -1,0 +1,162 @@
+[
+  {
+    "id": 1,
+    "title": "AI Writing Pro",
+    "description": "Generate high-quality content, blogs, and marketing copy in seconds with advanced AI.",
+    "price": 29,
+    "priceType": "/mo",
+    "badge": "Best Seller",
+    "badgeColor": "yellow",
+    "image": "https://cdn-icons-png.flaticon.com/512/10971/10971268.png",
+    "features": [
+      "Unlimited AI generations",
+      "50+ writing templates",
+      "Grammar checker",
+      "SEO optimization"
+    ]
+  },
+  {
+    "id": 2,
+    "title": "Design Templates Pack",
+    "description": "2000+ premium templates for social media, presentations, and marketing materials.",
+    "price": 49,
+    "priceType": "/One-Time",
+    "badge": "Popular",
+    "badgeColor": "purple",
+    "image": "https://cdn-icons-png.flaticon.com/512/12166/12166179.png",
+    "features": [
+      "2000+ templates",
+      "Monthly updates",
+      "Commercial license",
+      "Figma + PSD files"
+    ]
+  },
+  {
+    "id": 3,
+    "title": "Premium Stock Assets",
+    "description": "Access millions of royalty-free photos, videos, and graphics for your projects.",
+    "price": 19,
+    "priceType": "/mo",
+    "badge": "New",
+    "badgeColor": "green",
+    "image": "https://cdn-icons-png.flaticon.com/512/10466/10466047.png",
+    "features": [
+      "10M+ assets",
+      "Commercial use",
+      "No attribution",
+      "High resolution"
+    ]
+  },
+  {
+    "id": 4,
+    "title": "Automation Toolkit",
+    "description": "Automate repetitive tasks and streamline your workflow with powerful tools.",
+    "price": 79,
+    "priceType": "/mo",
+    "badge": "Best Seller",
+    "badgeColor": "",
+    "image": "https://cdn-icons-png.flaticon.com/512/10812/10812612.png",
+    "features": [
+      "50+ automations",
+      "API access",
+      "Custom workflows",
+      "Analytics dashboard"
+    ]
+  },
+  {
+    "id": 5,
+    "title": "Resume Builder Pro",
+    "description": "Create professional resumes and cover letters that land interviews.",
+    "price": 15,
+    "priceType": "/One-Time",
+    "badge": "New",
+    "badgeColor": "",
+    "image": "https://cdn-icons-png.flaticon.com/512/12597/12597512.png",
+    "features": [
+      "100+ templates",
+      "ATS optimization",
+      "Export to PDF",
+      "Cover letter included"
+    ]
+  },
+  {
+    "id": 6,
+    "title": "Social Media Content Kit",
+    "description": "Complete toolkit for creating engaging social media content across all platforms.",
+    "price": 39,
+    "priceType": "/mo",
+    "badge": "Best Seller",
+    "badgeColor": "yellow",
+    "image": "https://cdn-icons-png.flaticon.com/512/5968/5968890.png",
+    "features": [
+      "5000+ assets",
+      "Scheduler included",
+      "Caption generator",
+      "Trend analysis"
+    ]
+  },
+  {
+    "id": 7,
+    "title": "Video Editor AI",
+    "description": "Edit videos like a pro with AI-powered tools and effects.",
+    "price": 59,
+    "priceType": "/mo",
+    "badge": "New",
+    "badgeColor": "green",
+    "image": "https://cdn-icons-png.flaticon.com/512/12440/12440572.png",
+    "features": [
+      "Auto editing",
+      "AI subtitles",
+      "4K export",
+      "Stock footage"
+    ]
+  },
+  {
+    "id": 8,
+    "title": "Logo Maker Studio",
+    "description": "Create stunning logos and brand identities in minutes.",
+    "price": 25,
+    "priceType": "/One-Time",
+    "badge": "Popular",
+    "badgeColor": "purple",
+    "image": "https://cdn-icons-png.flaticon.com/512/5969/5969050.png",
+    "features": [
+      "Unlimited revisions",
+      "Vector files",
+      "Brand kit",
+      "Social media kit"
+    ]
+  },
+  {
+    "id": 9,
+    "title": "Email Marketing Pro",
+    "description": "Build, automate and optimize high-converting email campaigns.",
+    "price": 35,
+    "priceType": "/mo",
+    "badge": "Popular",
+    "badgeColor": "",
+    "image": "https://cdn-icons-png.flaticon.com/512/5968/5968940.png",
+    "features": [
+      "Unlimited campaigns",
+      "A/B testing",
+      "Analytics",
+      "Templates"
+    ]
+  },
+  {
+    "id": 10,
+    "title": "Notion Template Bundle",
+    "description": "Ultimate productivity system with 50+ premium Notion templates.",
+    "price": 89,
+    "priceType": "/One-Time",
+    "badge": "Best Seller",
+    "badgeColor": "yellow",
+    "image": "https://cdn-icons-png.flaticon.com/512/5968/5968993.png",
+    "features": [
+      "50+ templates",
+      "CRM + Wiki",
+      "Habit tracker",
+      "Finance manager"
+    ]
+  }
+]
